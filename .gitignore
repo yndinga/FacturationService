@@ -1,0 +1,47 @@
+# .NET
+bin/
+obj/
+*.user
+*.userosscache
+*.suo
+.vs/
+.vscode/
+project.lock.json
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.log
+publish/
+.vshistory/
+
+# Visual Studio
+.vs/
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.idea/
+*.sln.iml
+
+# Rider
+*.sln.iml
+
+# User-specific
+*.pfx
+appsettings.Development.json
+appsettings.Local.json
+
+# Build / packages
+*.nupkg
+*.snupkg
+**/packages/*
+
+# Test
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+coverage*.xml
